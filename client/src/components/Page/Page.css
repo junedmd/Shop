@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container{
+    
+    height: 100vh;
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f6fa;
+}
+.box{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+    /* border: 1px solid black; */
+    height: 600px;
+    width: 1000px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+}
+.left-sec{
+    width: 50%;
+   padding: 40px;
+}
+.right-sec{
+    width: 50%;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.form{
+    display: flex;
+    flex-direction: column;
+}
+.img{
+   background-repeat: no-repeat;
+   background-size:contain;
+   
+   height: 600px;
+   border-top-left-radius: 30px;
+}
+.text1{
+font-size: 36px;
+margin-bottom: 20px;
+
+}
+.form label{
+    font-size: 15px;
+    font-weight: 600;
+}
+.form input{
+    padding: 6px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(177, 177, 167);
+    border-radius: 10px;
+
+}
+.inline{
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    position: relative;
+}
+.inline p{
+    position: relative;
+    margin-bottom: 20px;
+    left: 10px;
+
+}
+
+.lines{
+    display: flex;
+    margin-top: 20px;
+}
+.line{
+    color: #959292;
+    width: 200px;
+    height: 1px solid rgb(123, 123, 123);
+    position: relative;
+    margin-top: 10px;
+}
+.text3{
+   padding-left: 10px;
+   padding-right: 10px;
+}
+.btn{
+    background-color: green;
+    color: white;
+    padding: 6px;
+    border-radius: 10px;
+
+}
+.btns{
+    display: flex;
+    justify-content: space-between;
+}
+.btns button{
+    background-color: #f5f6fa;
+    padding: 10px;
+    font-size: 12px;
+    border: 1px solid black;
+    margin: 15px;
+    border-radius: 10px ;
+}
+.text2{
+    
+    text-align: center;
+}
